@@ -1,11 +1,10 @@
 package com.example;
-
 import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
-
-class AppTest {
+import static org.junit.jupiter.api.Assertions.assertEquals;
+public class AppTest {
     @Test
-    void testAdd() {
-        assertEquals(5, App.add(2, 3));
+    public void testGreeting() {
+        App app = new App();
+        assertEquals("Hello World", app.getGreeting());
     }
 }
